@@ -12,9 +12,9 @@ We're not as stress resilient as men.
 We have a 28-day cycle while men have a 24-hour cycle...lucky bastards.
 
 You sleep in a house that was built by men.
-You drive in car on a road that was built by men.
-Society would not be able to function without men.
-...but without women there would be no men and no society.
+You drive in a car on a road that was built by men.
+Society would not be able to function without men;
+but without women there would be no men and no society.
 Rather than seeing each other as competition we complement each other.
 That's what makes the relationship between the two so beautiful.
 
