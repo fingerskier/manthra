@@ -1,7 +1,7 @@
-2025 Global Politics in A Nutshell
+# The Maker's Creed
 
-500 million Europeans are asking 300 million Americans to protect them from 140 million Russians.
-Meanwhile, 1 billion Muslims are seeking the repression of 10 million Jews.
+In 2025 500 million Europeans asked 300 million Americans to protect them from 140 million Russians.
+Meanwhile, 1 billion Muslims sought the repression of 10 million Jews.
 Wars are not fought to regain peace, not even for resources;
 but to prop up power centers. 
 
