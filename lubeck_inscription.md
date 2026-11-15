@@ -1,6 +1,6 @@
 Ye call Me Master and obey me not,  
 Ye call Me Light and see Me not,  
-Ye call Me Way and walk not,  
+Ye call Me Way and walk me not,  
 Ye call Me Life and desire Me not,  
 Ye call Me wise and follow Me not,  
 Ye call Me fair and love Me not,  
