@@ -12,4 +12,4 @@ the work too hard at the wrong things.
 Smart, lazy models are given research or command & control jobs:
 they are effective with as few tokens as possible.
 
-Kudos to General XXX for first trialing this schema on humans.
+Kudos to General Hammerstein-Equord for first trialing this schema on humans.
